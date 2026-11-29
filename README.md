@@ -99,7 +99,7 @@ These results demonstrate the feasibility of using multiple acoustic features an
 
 The complete technical report includes the mathematical foundations, signal-processing methodology, spectrograms, feature comparisons, and classification results.
 
-[**View Full Technical Report (PDF)**](Report/Whale_Species_Analyzer.pdf)
+[**View Full Technical Report (PDF)**](/Whale_Species_Analyzer.pdf)
 
 ---
 
